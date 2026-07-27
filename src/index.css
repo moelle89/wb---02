@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-luxury-anthracite: #1B1B1B;
+  --color-luxury-black: #111111;
+  --color-luxury-cream: #F8F6F2;
+  --color-luxury-gold: #B89B5E;
+  --color-luxury-gold-hover: #D4B36A;
+  --color-luxury-line: #DDD7CC;
+  --color-luxury-text: #2E2E2E;
+}
+
+@layer utilities {
+  .font-serif-luxury {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-sans-luxury {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #B89B5E;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4B36A;
+}
+
+/* Glass & subtle luxury line styling */
+.border-gold-subtle {
+  border-color: rgba(184, 155, 94, 0.25);
+}
+
+.bg-gold-glow {
+  background: radial-gradient(circle, rgba(184, 155, 94, 0.15) 0%, rgba(17, 17, 17, 0) 70%);
+}
+

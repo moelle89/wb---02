@@ -1,0 +1,6 @@
+{
+  "name": "Wirtschaftskanzlei Beratergruppe",
+  "description": "Die interdisziplinäre Wirtschaftskanzlei und Strategieberatung für Unternehmer, Familienunternehmen und vermögende Privatpersonen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
